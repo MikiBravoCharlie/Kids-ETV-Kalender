@@ -180,16 +180,6 @@
     {
      "start": "15:00",
      "ende": "16:00",
-     "kurs": "Floor Dance",
-     "alter": "5–8 J.",
-     "raum": "",
-     "kind": 6,
-     "art": "T",
-     "clubity": "Floor Dance 6-8 Jahre"
-    },
-    {
-     "start": "15:00",
-     "ende": "16:00",
      "kurs": "Hip-Hop",
      "alter": "4–6 J.",
      "raum": "HW",
@@ -755,7 +745,7 @@
    ]
   }
  ],
- "geprueft": "2026-12-08: alle Kurse im ETV-Mitgliederbereich (Clubity, Angebote, Filter Alter 2 bzw. 6, Orte Sportzentrum Bundesstraße, Sporthalle Hohe Weide, Bundesstraße 103) für die Woche 09.12.–15.12.2026 abgeglichen. Keine Abweichungen bei Zeiten, Tagen oder Alter. Fehlend: Floor Dance 6-8 Jahre (Di), zum zweiten Mal in Folge. Neu: Kindertanz 4-6 Jahre auch Di 15:15–16:00, auf Wunsch übernommen. Ausfall: Eltern-Kind-Turnen 2-4 Jahre Di 15.12. 17:00 (Hohe Weide).",
+ "geprueft": "2026-12-08: alle Kurse im ETV-Mitgliederbereich (Clubity, Angebote, Filter Alter 2 bzw. 6, Orte Sportzentrum Bundesstraße, Sporthalle Hohe Weide, Bundesstraße 103) für die Woche 09.12.–15.12.2026 abgeglichen. Keine Abweichungen bei Zeiten, Tagen oder Alter. Floor Dance 6-8 Jahre (Di) fehlte zum zweiten Mal in Folge und wurde auf Wunsch entfernt. Neu: Kindertanz 4-6 Jahre auch Di 15:15–16:00, auf Wunsch übernommen. Ausfall: Eltern-Kind-Turnen 2-4 Jahre Di 15.12. 17:00 (Hohe Weide).",
  "geprueft_am": "2026-12-08",
  "ignoriert": [
   "Judo U9, U11 Löwentraining (Fortgeschrittene)",
@@ -766,13 +756,5 @@
   "Parakarate",
   "Karate Gurtprüfungen vom 9. bis 1. Kyu"
  ],
- "fehlend_im_abgleich": [
-  {
-   "clubity": "Floor Dance 6-8 Jahre",
-   "kind": 6,
-   "tag": "Dienstag",
-   "fehlt_seit": "2026-11-29",
-   "fehlt_auch": "2026-12-08"
-  }
- ]
+ "fehlend_im_abgleich": []
 }
