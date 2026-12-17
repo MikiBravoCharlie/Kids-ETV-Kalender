@@ -53,16 +53,6 @@
      "clubity": "Kinderturnen 4-6 Jahre"
     },
     {
-     "start": "15:00",
-     "ende": "16:00",
-     "kurs": "Mini-Judo",
-     "alter": "6–7 J.",
-     "raum": "",
-     "kind": 6,
-     "art": "A",
-     "clubity": "Mini Judo"
-    },
-    {
      "start": "15:15",
      "ende": "16:00",
      "kurs": "Musikalische Früherziehung Mini",
@@ -81,6 +71,16 @@
      "kind": 2,
      "art": "S",
      "clubity": "Eltern-Kind-Turnen 2-4 Jahre"
+    },
+    {
+     "start": "16:00",
+     "ende": "17:00",
+     "kurs": "Mini-Judo",
+     "alter": "6–8 J.",
+     "raum": "",
+     "kind": 6,
+     "art": "A",
+     "clubity": "Mini Judo"
     },
     {
      "start": "16:00",
@@ -416,7 +416,7 @@
      "start": "16:00",
      "ende": "17:00",
      "kurs": "Mini-Judo",
-     "alter": "6–7 J.",
+     "alter": "6–8 J.",
      "raum": "",
      "kind": 6,
      "art": "A",
@@ -511,7 +511,7 @@
      "start": "16:00",
      "ende": "17:00",
      "kurs": "Mini-Judo",
-     "alter": "6–7 J.",
+     "alter": "6–8 J.",
      "raum": "",
      "kind": 6,
      "art": "A",
@@ -745,8 +745,8 @@
    ]
   }
  ],
- "geprueft": "2026-12-08: alle Kurse im ETV-Mitgliederbereich (Clubity, Angebote, Filter Alter 2 bzw. 6, Orte Sportzentrum Bundesstraße, Sporthalle Hohe Weide, Bundesstraße 103) für die Woche 09.12.–15.12.2026 abgeglichen. Keine Abweichungen bei Zeiten, Tagen oder Alter. Floor Dance 6-8 Jahre (Di) fehlte zum zweiten Mal in Folge und wurde auf Wunsch entfernt. Neu: Kindertanz 4-6 Jahre auch Di 15:15–16:00, auf Wunsch übernommen. Ausfall: Eltern-Kind-Turnen 2-4 Jahre Di 15.12. 17:00 (Hohe Weide).",
- "geprueft_am": "2026-12-08",
+ "geprueft": "2026-12-17: alle Kurse im ETV-Mitgliederbereich (Clubity, Angebote, Filter Alter 2 bzw. 6, Orte Sportzentrum Bundesstraße, Sporthalle Hohe Weide, Bundesstraße 103) abgeglichen. Die Woche 18.12.–24.12.2026 liegt in den Weihnachtsferien, daher zusätzlich die erste reguläre Woche 04.01.–10.01.2027 geprüft. Kurse für 2 Jahre ohne Abweichungen. Automatisch angepasst: Mini Judo Mo 15:00–16:00 auf 16:00–17:00, Altersangabe Mini Judo 6–7 J. auf 6–8 J. Fehlend ab Januar, erstmals: Karate Anfänger (Di, Do, Fr), Judo Jugend U9 & U11 (Fr). Neu, nicht übernommen: Mini Judo auch Di und Fr 16:00–17:00, Bewegungsspiele 6-9 Jahre auch Mi 17:00–18:00. Ausfälle: Tänzerische Früherziehung Mini So 20.12. und 03.01., Ballett 4-6 und 6-8 Jahre Do 24.12. und 31.12., Kinderturnen 4-6 und 6-8 Jahre Mo 28.12.; übrige Kurse in den Ferien größtenteils ohne Termine.",
+ "geprueft_am": "2026-12-17",
  "ignoriert": [
   "Judo U9, U11 Löwentraining (Fortgeschrittene)",
   "Judo Jugend ID-Judo",
@@ -756,5 +756,30 @@
   "Parakarate",
   "Karate Gurtprüfungen vom 9. bis 1. Kyu"
  ],
- "fehlend_im_abgleich": []
+ "fehlend_im_abgleich": [
+  {
+   "clubity": "Karate Anfänger",
+   "kind": 6,
+   "tag": "Dienstag",
+   "fehlt_seit": "2026-12-17"
+  },
+  {
+   "clubity": "Karate Anfänger",
+   "kind": 6,
+   "tag": "Donnerstag",
+   "fehlt_seit": "2026-12-17"
+  },
+  {
+   "clubity": "Karate Anfänger",
+   "kind": 6,
+   "tag": "Freitag",
+   "fehlt_seit": "2026-12-17"
+  },
+  {
+   "clubity": "Judo Jugend U9 & U11",
+   "kind": 6,
+   "tag": "Freitag",
+   "fehlt_seit": "2026-12-17"
+  }
+ ]
 }
